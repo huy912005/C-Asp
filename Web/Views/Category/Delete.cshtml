@@ -1,0 +1,26 @@
+﻿@model Category
+<form method="post" asp-action="Delete">
+    <div class="container">
+        <h1>Delete Category</h1>
+        @* <div asp-validation-summary=All></div> *@
+        <input asp-for="Id" hidden />
+        <div class="mb-3">
+            <label asp-for="Name" class="form-label"></label>
+            <input asp-for="Name" class="form-control" disabled/>
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="displayOrder" class="form-label"></label>
+            <input asp-for="displayOrder" class="form-control" disabled />
+            <span asp-validation-for="displayOrder" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <button type="submit" class="btn btn-primary">Delete</button>
+            <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+        </div>
+    </div>
+</form>
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
