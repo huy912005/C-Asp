@@ -1,0 +1,11 @@
+F:\2025-2026\2026\C#\Wev\Web.Utility\bin\Debug\net9.0\Web.Utility.deps.json
+F:\2025-2026\2026\C#\Wev\Web.Utility\bin\Debug\net9.0\Web.Utility.dll
+F:\2025-2026\2026\C#\Wev\Web.Utility\bin\Debug\net9.0\Web.Utility.pdb
+F:\2025-2026\2026\C#\Wev\Web.Utility\obj\Debug\net9.0\Web.Utility.GeneratedMSBuildEditorConfig.editorconfig
+F:\2025-2026\2026\C#\Wev\Web.Utility\obj\Debug\net9.0\Web.Utility.AssemblyInfoInputs.cache
+F:\2025-2026\2026\C#\Wev\Web.Utility\obj\Debug\net9.0\Web.Utility.AssemblyInfo.cs
+F:\2025-2026\2026\C#\Wev\Web.Utility\obj\Debug\net9.0\Web.Utility.csproj.CoreCompileInputs.cache
+F:\2025-2026\2026\C#\Wev\Web.Utility\obj\Debug\net9.0\Web.Utility.dll
+F:\2025-2026\2026\C#\Wev\Web.Utility\obj\Debug\net9.0\refint\Web.Utility.dll
+F:\2025-2026\2026\C#\Wev\Web.Utility\obj\Debug\net9.0\Web.Utility.pdb
+F:\2025-2026\2026\C#\Wev\Web.Utility\obj\Debug\net9.0\ref\Web.Utility.dll

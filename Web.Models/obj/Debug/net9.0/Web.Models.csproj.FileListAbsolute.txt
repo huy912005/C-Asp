@@ -1,0 +1,12 @@
+F:\2025-2026\2026\C#\Wev\Web.Models\bin\Debug\net9.0\Web.Models.deps.json
+F:\2025-2026\2026\C#\Wev\Web.Models\bin\Debug\net9.0\Web.Models.dll
+F:\2025-2026\2026\C#\Wev\Web.Models\bin\Debug\net9.0\Web.Models.pdb
+F:\2025-2026\2026\C#\Wev\Web.Models\obj\Debug\net9.0\Web.Models.csproj.AssemblyReference.cache
+F:\2025-2026\2026\C#\Wev\Web.Models\obj\Debug\net9.0\Web.Models.GeneratedMSBuildEditorConfig.editorconfig
+F:\2025-2026\2026\C#\Wev\Web.Models\obj\Debug\net9.0\Web.Models.AssemblyInfoInputs.cache
+F:\2025-2026\2026\C#\Wev\Web.Models\obj\Debug\net9.0\Web.Models.AssemblyInfo.cs
+F:\2025-2026\2026\C#\Wev\Web.Models\obj\Debug\net9.0\Web.Models.csproj.CoreCompileInputs.cache
+F:\2025-2026\2026\C#\Wev\Web.Models\obj\Debug\net9.0\Web.Models.dll
+F:\2025-2026\2026\C#\Wev\Web.Models\obj\Debug\net9.0\refint\Web.Models.dll
+F:\2025-2026\2026\C#\Wev\Web.Models\obj\Debug\net9.0\Web.Models.pdb
+F:\2025-2026\2026\C#\Wev\Web.Models\obj\Debug\net9.0\ref\Web.Models.dll
